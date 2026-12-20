@@ -2,8 +2,6 @@
 
 #### This is a collection of my favorite *free* online OSINT tools for various use cases. I will continually update this list.
 
-<!--more-->
-
 ## Images and Video
 - Google Lens: https://lens.google.com/search?p=
 - Metadata2go: https://www.metadata2go.com

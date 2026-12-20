@@ -10,7 +10,6 @@
 - PimEyes: https://pimeyes.com/en
 - TinEye: https://tineye.com
 
----
 
 ## Maps and Geolocation
 - Bing Maps: https://www.bing.com/maps
@@ -20,7 +19,6 @@
 - Mapillary: https://www.mapillary.com
 - OpenStreetMap: https://www.openstreetmap.org
 
----
 
 ## Misc.
 - DNSDumpster: https://dnsdumpster.com
@@ -30,7 +28,6 @@
 - Wayback Machine: https://web.archive.org
 - WiGLE: https://www.wigle.net
 
----
 
 ## People
 - Black Book: https://blackbookonline.info
@@ -40,6 +37,3 @@
 - True People Search: https://truepeoplesearch.com
 - WhatsMyName: https://whatsmyname.app
 - Whitepages: https://whitepages.com 
-
-Tags: #OSINT #Misc 
-Comments: <!--comment-->
